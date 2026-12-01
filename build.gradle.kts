@@ -11,7 +11,7 @@ val patchedTransitiveDependencies = listOf(
     "io.netty:netty-handler:4.1.137.Final",
     "io.netty:netty-handler-proxy:4.1.137.Final",
     "io.netty:netty-resolver:4.1.137.Final",
-    "io.netty:netty-transport:4.1.137.Final",
+    "io.netty:netty-transport:4.2.21.Final",
     "io.netty:netty-transport-native-unix-common:4.1.137.Final",
     "org.apache.commons:commons-lang3:3.18.0",
     "org.apache.httpcomponents:httpclient:4.5.14",
