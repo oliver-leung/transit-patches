@@ -1,7 +1,7 @@
 // Root build configuration for transit-patches
 
 val patchedTransitiveDependencies = listOf(
-    "com.google.guava:guava:33.7.2-jre",
+    "com.google.guava:guava:33.8.0-jre",
     "io.netty:netty-buffer:4.1.137.Final",
     "io.netty:netty-codec:4.1.137.Final",
     "io.netty:netty-codec-http:4.1.137.Final",
